@@ -1,0 +1,334 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* border: 1px solid rgb(255, 255, 255); */
+}
+
+/* Typography and shared value */
+.merriweather-merriweather {
+    font-family: "Merriweather", serif;
+}
+.inter-typography {
+    font-family: "Inter", sans-serif;
+}
+.flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.description{
+    color: #070211;
+    opacity: 60%;
+}
+
+/* header  */
+header{
+    width: 90%;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+.banner {
+    background-image:linear-gradient(rgba(0, 0, 0, 0.5)), url(../images/Banner\ Image.png);
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px
+}
+.banner-content{
+    height: 100%;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: aliceblue;
+    text-align: center;
+    border-radius: 50px;
+}
+.banner-content h3 {
+    font-size: 32px;
+}
+.banner-content h1 {
+    font-size: 72px;
+}
+/* header Closed */
+
+/* off section  */
+.off-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.off-text {
+    margin: 0 auto;
+    text-align: center;
+}
+.off-text h1 {
+    color: #FF0000;
+    font-weight: 800;
+    font-size: 72px;
+    margin: 120px 0 48px;
+}
+.off-text h3 {
+    color: red;
+    font-weight: 600;
+    font-size: 24px;
+}
+.off-text h2 {
+    font-weight: 800;
+    font-size: 48px;
+    margin: 16px 0 48px;
+}
+.off-section img {
+    width: 500px;
+    height: auto;
+}
+/* Off section closed  */
+
+/* Welcome Greetings  */
+.welcome-section {
+    margin: 0 auto;
+    width: 90%;
+    margin-top: 120px;
+}
+.welcome-greetings {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6)), url("../images/Vectorrr.png");
+    border-radius: 20px;
+    height: 600px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 68px 120px 68px 126px;
+    gap: 40px;
+}
+.welcome-greetings img {
+    width: 300px;
+    height: auto;
+}
+.welcome-txt h1{
+    font-size: 54px;
+    margin-bottom: 24px;
+}
+.welcome-txt p {
+    font-size: 18px;
+    opacity: 80%;
+    margin-bottom: 48px;
+}
+.btn {
+    background-color: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+/* Welcome section Closed  */
+
+/* Booking  */
+.booking-txt {
+    margin-top: 120px;
+    padding: 100px 380px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.booking-txt h4 {
+    font-size: 30px;
+    margin-bottom: 32px;
+}
+.booking-span {
+    color: #FF0000;
+}
+.booking-txt button{
+    background-color: #FF0000;
+    border: none;
+    padding: 20px;
+    border-radius: 8px;
+    color: white;
+    font-weight: 800;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.booking-txt button:hover {
+    background-color: transparent;
+    border: 1px solid #FF0000;
+    color: #FF0000;
+}
+/* Booking Section Closed  */
+
+/* New Offer  */
+.upcoming-offer {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    padding: 0 140px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-top: 80px;
+}
+.upcoming-offer h1 {
+    margin: 24px 0px ;
+}
+.circle {
+    height: 450px;
+    width: 450px;
+    color: transparent;
+    border: 10px solid #FF0000;
+    border-radius: 50%;
+}
+.upcoming-txt img {
+    width: 140px;
+    height: auto;
+    margin-top: 40px;
+}
+/* New Offer Closed  */
+
+/* Holiday  */
+.holiday-section {
+    flex-direction: column;
+}
+.holiday {
+    overflow: hidden;
+    width: 90%;
+}
+.holiday-sale {
+    flex-direction: column;
+    margin-top: 120px;
+    padding: 0 140px;
+}
+.holiday-sale h4 {
+    font-size: 24px;
+    font-weight: 600;
+}
+.holiday-sale h1  {
+    font-size: 72px;
+    font-weight: 800;
+    margin: 16px 0 28px;
+}
+.holiday-sale p {
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+}
+.holiday-image {
+    position: relative;
+}
+.holiday-image img{
+    width: 100%;
+    border-radius: 0 10px 0 0;
+    margin-top: 100px;
+}
+.holiday-icon {
+    display: flex;
+    height: 300px;
+}
+.holiday .img-1 {
+    width: 650px;
+    height: auto;
+    position: absolute;
+    top: -50px;
+}
+.holiday .img-2 {
+    width: 200px;
+    height: auto;
+    position: absolute;
+    right: 0;
+}
+/* Holiday Closed  */
+
+/* Showcase  */
+.showcase{
+    padding:0 140px;
+}
+.showcase-txt {
+    flex-direction: column;
+}
+.showcase-txt h4 {
+    margin: 110px 0 16px;
+    font-size: 24px;
+    font-weight: 600;
+}
+.showcase-txt h1 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+.showcase-txt p {
+    font-size: 20px;
+    text-align: center;
+}
+.showcase-images {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    margin-top: 48px;
+    gap: 24px;
+}
+.showcase-image img{
+    width: 320px;
+    height: auto;
+}
+/* showcase closed  */
+
+/* Newsletter  */
+.newletter {
+    padding:0 140px;
+    flex-direction: column;
+    margin-top: 130px;
+}
+.newletter img {
+    height: auto;
+    width: 150px;
+    margin: 70px 0 48px 0;
+}
+.newletter h1 {
+    font-size: 48px;
+    font-weight: 800;
+}
+.newletter p {
+    margin: 22px 0 48px;
+    text-align: center;
+}
+.newlatter-input {
+    margin-bottom: 80px;
+}
+.newlatter-input input[type="email"] {
+    height: 72px;
+    width: 600px;
+    border-radius: 50px 0 0 50px;
+    padding-left: 20px;
+    font-size: 20px;
+    border: none;
+    outline: none;
+    background-color: #e5e2e2;
+}
+.newlatter-input input[type="submit"] {
+    height: 72px;
+    width: 200px;
+    border-radius: 0 50px 50px 0;
+    border: none;
+    outline: none;
+    background-color: #FF0000;
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    transition: 0.5s;
+}
+input[type="submit"]:hover {
+    background-color: #070211;
+    scale: 1.05;
+}
+/* Newsletter Closed  */
+
+/* Footer  */
